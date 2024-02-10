@@ -10,7 +10,7 @@ My hope is that this tool can replace the ever-present and growing number of spr
 ## Contents
 
 * User Guide
-    * 
+    * [Refinery](https://github.com/gcurrier/PerpReqCalc/wiki/Refinery)
     * Reverse Engineering
     * Prototyping
     * Factory Production
