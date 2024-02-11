@@ -7,13 +7,6 @@ This app currently maintains no active connections to any part of the Open Perpe
 
 My hope is that this tool can replace the ever-present and growing number of spreadsheets I use, and bring all the required information into one easy-to-use app.
 
-## Contents
-
-* User Guide
-    * [Refinery](https://github.com/gcurrier/PerpReqCalc/wiki/Refinery)
-    * Reverse Engineering
-    * Prototyping
-    * Factory Production
 
 
 
