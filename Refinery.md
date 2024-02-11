@@ -7,7 +7,9 @@
 
 ## Calculation Methods
 
-### The are several variables that must be manually given for the correct calculation of required amounts:
+### Manual Inputs
+
+The are several variables that must be manually given for the correct calculation of required amounts:
 
 `relation` The displayed relation value found in the _Assignments_ list
 
@@ -16,7 +18,9 @@
 `extensionLevel` The level of your agent's _Refinery_ extension
 <br />
 <br />
-### Automatic inputs (inputs that are a result of server level information - hard-coded in this app) are
+### Automatic inputs 
+
+(inputs that are a result of server level information - hard-coded in this app)
 
 `facilityOptionPoints` Your relation/standing value with regard to the owner of said facility
 
